@@ -4,6 +4,12 @@ Minimal reproduction demonstrating that an invalid `electronLanguages` entry in 
 
 The build succeeds without any warning or error, even though the resulting package contains no locale files.
 
+Here's a screen recording of the crash:
+
+<video src="https://github.com/poran-dip/electron-crash/raw/main/recording.mp4" controls width="600"></video>
+
+([direct link](./recording.mp4) if the embed doesn't load)
+
 ## The issue
 
 Using:
