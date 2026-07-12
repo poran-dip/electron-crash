@@ -1,0 +1,25 @@
+{
+  "name": "electron-crash",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "electron/main.js",
+  "scripts": {
+    "build": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^43.1.0",
+    "electron-builder": "^26.15.3"
+  },
+  "build": {
+    "appId": "dev.poran.electroncrash",
+    "files": [
+      "electron/**/*"
+    ],
+    "electronLanguages": [
+      "en"
+    ],
+    "directories": {
+      "output": "release"
+    }
+  }
+}
