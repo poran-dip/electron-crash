@@ -6,7 +6,8 @@ The build succeeds without any warning or error, even though the resulting packa
 
 Here's a screen recording of the crash:
 
-<video src="https://github.com/poran-dip/electron-crash/raw/main/recording.mp4" controls width="600"></video>
+[<video src="https://github.com/poran-dip/electron-crash/raw/main/recording.mp4" controls width="600"></video>
+](https://github.com/user-attachments/assets/f668f9be-f8f5-45a2-89b0-cc5120a0c897)
 
 ([direct link](./recording.mp4) if the embed doesn't load)
 
